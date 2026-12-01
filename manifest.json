@@ -1,1 +1,18 @@
-
+{
+  "name": "مؤسسة الهدف الذهبي للمقاولات والديكورات",
+  "short_name": "الهدف الذهبي",
+  "description": "مقاولات عامة، تشطيبات وديكورات، كهرباء وسباكة، ومنازل ذكية",
+  "start_url": "./index.html",
+  "display": "standalone",
+  "background_color": "#0B0D10",
+  "theme_color": "#D4AF37",
+  "dir": "rtl",
+  "lang": "ar",
+  "icons": [
+    {
+      "src": "logo.png",
+      "sizes": "512x512",
+      "type": "image/png"
+    }
+  ]
+}
